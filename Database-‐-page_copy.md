@@ -4,7 +4,7 @@ Table design is as follows
 unique id
 ## language
 language for copy
-## manufacturer
+## manufacturer_slug
 manufacturer slug
 ## model_slug
 model slug
