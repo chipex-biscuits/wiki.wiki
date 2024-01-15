@@ -239,8 +239,9 @@ $logo = dbc_manufacturer_copy('model-list');
 	[...]
 </ul>
 ```
+![Pasted image 20231212155543](https://github.com/neilzilla/chipex-db-colours/assets/903045/04315456-9188-436e-b3e9-c6f494535c6e)
 
-![[Pasted image 20231212155543.png]]
+
 ## 11 How it Works Heading
 ### how-it-works-heading
 
@@ -326,7 +327,7 @@ $logo = dbc_manufacturer_copy('find-your-code-text');
 Our colour code finder tool makes it easy to locate the code using your registration. Simply type in your registration and we'll find the exact code you need for your BMW. With Chipex, you can be confident that you're getting the right touch up paint kit for your car. You’ll find the colour code finder in the yellow box at the top of the page, or you can simply click here.
 ```
 
-![[Pasted image 20231213192424.png]]
+![Pasted image 20231213192424](https://github.com/neilzilla/chipex-db-colours/assets/903045/e753aa38-bd7f-4c6d-b27e-f105e5516d15)
 
 ## 15 Where to Find Heading
 ### where-to-find-heading
