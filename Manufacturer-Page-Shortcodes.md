@@ -571,8 +571,7 @@ $logo = dbc_manufacturer_copy('code-location-images');
 	</li>
 </ul>
 ```
-
-![[Pasted image 20231214122351.png]]
+![Pasted image 20231214122351](https://github.com/neilzilla/chipex-db-colours/assets/903045/5f940e5c-53d0-4675-b4d9-3efb97fb3af6)
 
 ## 24 FAQ Heading
 ### faq-heading
