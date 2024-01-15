@@ -1,4 +1,5 @@
-![[Pasted image 20231211144722.png]]
+
+![Pasted image 20231211144722](https://github.com/neilzilla/chipex-db-colours/assets/903045/1044940c-fe5b-4fc3-9da7-0fff82ed58a1)
 
 # 1 Logo
 ### logo
@@ -93,8 +94,7 @@ $logo = dbc_manufacturer_copy('hero-image');
 <!-- outputs html element as below -->
 <img width="800" height="548" src="http://multisite.test/wp-content/uploads/2023/12/BMW.jpg" class="attachment-full size-full" alt="" decoding="async" srcset="http://multisite.test/wp-content/uploads/2023/12/BMW.jpg 800w, http://multisite.test/wp-content/uploads/2023/12/BMW-300x206.jpg 300w, http://multisite.test/wp-content/uploads/2023/12/BMW-768x526.jpg 768w, http://multisite.test/wp-content/uploads/2023/12/BMW-600x411.jpg 600w" sizes="(max-width: 800px) 100vw, 800px" style="width:100%;height:68.5%;max-width:800px;">
 ```
-
-![[Pasted image 20231212115424.png]]
+![Pasted image 20231212115346](https://github.com/neilzilla/chipex-db-colours/assets/903045/ecc63eb2-d5f1-4f19-8bd2-f24622f68304)
 
 ## 5 Kit Heading
 ### kit-heading
@@ -182,8 +182,7 @@ $logo = dbc_manufacturer_copy('kit-image');
 <!-- outputs html element as below -->
 <img width="500" height="485" src="http://multisite.test/wp-content/uploads/2023/12/Chipex-Web-Brands.jpg" class="attachment-full size-full" alt="" decoding="async" srcset="http://multisite.test/wp-content/uploads/2023/12/Chipex-Web-Brands.jpg 500w, http://multisite.test/wp-content/uploads/2023/12/Chipex-Web-Brands-300x291.jpg 300w" sizes="(max-width: 500px) 100vw, 500px" style="width:100%;height:97%;max-width:500px;">
 ```
-
-![[Pasted image 20231212153201.png]]
+![Pasted image 20231212153201](https://github.com/neilzilla/chipex-db-colours/assets/903045/ad12e0ac-dffc-4ca1-b9e5-fab7c53ec9af)
 
 ## 9 Model List Heading
 ### model-list-heading
