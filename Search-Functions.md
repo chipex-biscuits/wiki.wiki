@@ -8,7 +8,7 @@ The search functionality has a template that needs creating and then setting in 
 
 The search results code **will only show results when used on this page** and will not function without setting it.
 
-This selected page is also behind the scenes to construct the relevant links for pagination.
+This selected page (Search Template) is also used behind the scenes to construct the relevant links for pagination.
 
 # Test Shortcodes
 These shortcodes can be used to get an idea of how the search function works, and also provide example code for usage.
