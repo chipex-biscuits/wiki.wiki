@@ -73,6 +73,7 @@ Returned array:
   ]
 ]
 ```
+The above data should prove enough to create pagination elements.
 ### Get Search URL
 `dbc_get_search_url()`
 
