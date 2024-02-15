@@ -73,4 +73,15 @@ Returned array:
   ]
 ]
 ```
+### Get Search URL
+`dbc_get_search_url()`
 
+This function will return the search page url, e.g., `http://chipex.test/search/`.
+
+Append the following query variables to this url:
+
+`paint_search` for the search term
+
+`paint_page` for the paginated page
+
+e.g., `http://chipex.test/search/?paint_search=369&paint_page=2`
