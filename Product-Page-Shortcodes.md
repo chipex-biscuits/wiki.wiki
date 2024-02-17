@@ -7,6 +7,8 @@
 - `colour-code` - Colour code
 - `colour-hex` - Hex code for the colour
 - `colour-tricoat` - Returns 1 if tricoat, 0 if not
+- `models` - A list of models that colour belongs to
+- `years` - A list of years for that colour
 
 ## Using Shortcodes
 I don't think we will be using shortcodes on product pages, but I've included functionality just in case.
