@@ -1,0 +1,46 @@
+## Function
+Returns an array of manufacturers and their data, including logo src and url links to manufacturer pages.
+```
+// function dbc_get_all_manufacturers()
+$data = dbc_get_all_manufacturers();
+
+// returns
+[
+  [
+    "manufacturer" => "Acura",
+    "manufacturer_slug" => "acura",
+    "logo" => [
+      "src"=> "http://multisite.test/wp-content/uploads/2023/12/bmw_white.png",
+      "width" => 300,
+      "height" => 300,
+      "resized" => false
+    ],
+    "url" => "http://multisite.test/testing/acura"
+  ],
+  [
+    "manufacturer" => "Alfa Romeo",
+    "manufacturer_slug" => "alfa-romeo",
+    "logo" => NULL,
+    "url" => "http://multisite.test/testing/alfa-romeo"
+  ],
+  ...
+```
+
+## Shortcode
+```
+[chipex-manufacturers]
+```
+This outputs an unordered list element containing links with titles and logos to each manufacturer page.
+```
+<ul>
+  <a href="http://multisite.test/testing/acura" data-bcup-haslogintext="no">
+    <img src="http://multisite.test/wp-content/uploads/2023/12/bmw_white.png">
+    <h5>Acura</h5>
+  </a>
+  <a href="http://multisite.test/testing/alfa-romeo" data-bcup-haslogintext="no">
+    <img src="http://multisite.test/wp-content/uploads/woocommerce-placeholder.png">
+    <h5>Alfa Romeo</h5>
+  </a>
+  ...
+</ul>
+```
