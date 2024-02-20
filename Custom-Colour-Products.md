@@ -39,3 +39,9 @@ An example of adding these custom fields as html to the standard form is as foll
 ```
 
 For more complex integrations, please ask for advice as this has not been tested with add to cart functions over ajax at this point.
+
+## Examples
+
+(these may change)
+ [Touch up kit](https://chipex.biscuits.build/product/touch-up-kit-custom/)
+ [Single Paint](https://chipex.biscuits.build/product/single-paint/)
