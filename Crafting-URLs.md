@@ -31,3 +31,23 @@ In order to get the prefix to build full urls, we have the below function.
 ```
 dbc_get_prefix()
 ```
+
+## Building URLs
+
+Using the above information, we can build a url in the following way.
+```php
+// url /brands/bmw/1-series
+$prefix = $dbc_get_prefix();
+$manufacturer = 'bmw'; // get this from manufacturer_slug from e.g., a colour
+$model = '1-series'; // get this from model_slug from e.g., a colour
+$url = "/$prefix/$manufacturer/$model/"; // always use trailing slash to avoid redirecting
+echo $url;
+
+// full url https://chipex.com/brands/bmw/1-series
+$prefix = $dbc_get_prefix();
+$manufacturer = 'bmw'; // get this from manufacturer_slug from e.g., a colour
+$model = '1-series'; // get this from model_slug from e.g., a colour
+$url = site_url("/$prefix/$manufacturer/$model/"); // site_url function will build full url
+echo $url;
+
+```
