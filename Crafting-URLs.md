@@ -49,5 +49,13 @@ $manufacturer = 'bmw'; // get this from manufacturer_slug from e.g., a colour
 $model = '1-series'; // get this from model_slug from e.g., a colour
 $url = site_url("/$prefix/$manufacturer/$model/"); // site_url function will build full url
 echo $url;
+```
+The colour data returned on a model page includes the url now.
+```php
+$colours = dbc_model_copy('colour-list');
+foreach($colours as $colour){
+  // echo full url
+  echo site_url($colour['url']);
+}
 
 ```
