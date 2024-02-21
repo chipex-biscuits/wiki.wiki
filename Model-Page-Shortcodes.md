@@ -20,7 +20,8 @@ $colours = dbc_model_copy('colour-list');
     "colour" => "Alpine White",
     "colour_slug" => "alpine-white-300",
     "hex" => "#F9FBFD",
-    "code" => "300"
+    "code" => "300",
+    "url" => "/brands/bmw/alpine-white-300/"
   ]
   ...
 ]
