@@ -1,0 +1,88 @@
+# Setup
+
+The search functionality has a template that needs creating and then setting in the `DB Colour Pages` settings.
+
+![image](https://github.com/neilzilla/chipex-db-colours/assets/903045/667e0c26-b2e1-4e34-ac7f-0a8dfc2ae051)
+
+![image](https://github.com/neilzilla/chipex-db-colours/assets/903045/67e46368-3ce0-4a72-9b76-2b83be087c37)
+
+The search results code **will only show results when used on this page** and will not function without setting it.
+
+This selected page (Search Template) is also used behind the scenes to construct the relevant links for pagination.
+
+# Test Shortcodes
+These shortcodes can be used to get an idea of how the search function works, and also provide example code for usage.
+
+### Test Search Box
+```
+[test-search-box]
+```
+This will output a small search form for searching colour codes.
+
+The source for this shortcode can be found `<db-colours-plugin>/templates/test-search-box.php`.
+
+### Test Search Results
+```
+[test-search-results]
+```
+This will out put the search page results and can only be used on the designated search template (results will be empty if used elsewhere).
+
+This also has an example of pagination.
+
+The source for this shortcode can be found `<db-colours-plugin>/templates/test-search-results.php`.
+
+
+# Functional Components
+
+### Get Paint Search
+`dbc_get_paint_search()`
+
+This returns the main search result data already processed and ready to be displayed.
+
+When used on the correct search page, this function will parse the query string variables `paint_search` and `paint_page` and return an array of the relevant data to display.
+
+Example url: `http://chipex.test/search/?paint_search=arctic&paint_page=2`
+
+Returned array:
+```
+[
+  "search_page" => "http://chipex.test/search/",
+  "search_query" => "arctic",
+  "total_results" => 183,
+  "total_pages" => 4,
+  "current_page" => 2,
+  "current_result_start" => 51,
+  "current_result_end" => 100,
+  "next_page" => 3,  // or null if current page is last
+  "next_page_link" => "http://multisite.test/search/?paint_search=arctic&paint_page=3", // or null if current page is last
+  "prev_page" => 1,  // or null if current page is first
+  "prev_page_link" => "http://multisite.test/search/?paint_search=arctic&paint_page=1", // or null if current page is first
+  "results" => [
+    [
+      "manufacturer" => "Chevrolet",
+      "manufacturer_slug" => "chevrolet",
+      "model" => "Corvette",
+      "model_slug" => "corvette",
+      "colour" => "Arctic White",
+      "colour_slug" => "arctic-white-g8g-wa9567-10",
+      "hex" => "#F9FBFD",
+      "code" => "G8G/WA9567/10",
+      "years" => "1989,1990,1991,1992,1993,1994,1995,1996,1997,1998,1999,2000,2004,2005,2006,2007,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023"
+    ],
+    ...
+  ]
+]
+```
+The above data should prove enough to create pagination elements.
+### Get Search URL
+`dbc_get_search_url()`
+
+This function will return the search page url, e.g., `http://chipex.test/search/`.
+
+Append the following query variables to this url:
+
+`paint_search` for the search term
+
+`paint_page` for the paginated page
+
+e.g., `http://chipex.test/search/?paint_search=369&paint_page=2`
