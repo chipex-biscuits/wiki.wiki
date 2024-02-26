@@ -47,8 +47,18 @@ This outputs an unordered list element containing links with titles and logos to
 ```
 
 # Check if Dynamic Product Page
+
+### Function
+returns `Boolean`.
 ```
 $test = dbc_is_db_product();
 
 ```
 `$test` will equal `true` if it is a database product page, or `false` if it is not.
+
+# Get Manufacturer Logo
+### Function
+Returns false if doesn't exist or error, and array containing image data if exists.
+```
+$image = dbc_get_logo('bmw');
+```
