@@ -1,5 +1,5 @@
 # All Manufacturer Data
-## Function
+### Function
 Returns an array of manufacturers and their data, including logo src and url links to manufacturer pages.
 ```
 // function dbc_get_all_manufacturers()
@@ -27,7 +27,7 @@ $data = dbc_get_all_manufacturers();
   ...
 ```
 
-## Shortcode
+### Shortcode
 ```
 [chipex-manufacturers]
 ```
