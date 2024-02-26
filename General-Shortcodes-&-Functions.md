@@ -1,3 +1,4 @@
+# All Manufacturer Data
 ## Function
 Returns an array of manufacturers and their data, including logo src and url links to manufacturer pages.
 ```
