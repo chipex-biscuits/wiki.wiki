@@ -14,9 +14,14 @@ Now when a customer visits this product page, it will show the inputs for the pr
 This can be styled to fit the theme.
 
 ## Editing Input Labels
-![image](https://github.com/neilzilla/chipex-db-colours/assets/903045/fe2ef6b2-ec4b-422e-aa96-0a0284212c39)
+![image](https://github.com/neilzilla/chipex-db-colours/assets/903045/6d771faf-0c95-401c-9df1-b0d15913c79f)
+These labels are separate to the ones for colour information shown on Checkout and in Orders and can be found on the 'Product Copy' settings page.
 
-The input labels use the same titles as what is tagged on the custom colour products, and can be edited in the 'DB Colour Pages', 'Product Copy' settings section.
+On this page you can also edit the placeholder text shown on each input.
+
+To hide a label for an input, simply leave it black.
+
+If you would like to change the order of the inputs shown, hide an input altogether or add a new input, please contact the dev team.
 
 ## Custom Integrations
 
@@ -27,6 +32,7 @@ The name of each field is as follows:
 - `dbc-model` - model
 - `dbc-colour` - colour
 - `dbc-colour-code` - colour code
+- `dbc-year` - year
 
 An example of adding these custom fields as html to the standard form is as follows
 ```html
