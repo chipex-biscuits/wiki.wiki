@@ -45,3 +45,10 @@ This outputs an unordered list element containing links with titles and logos to
   ...
 </ul>
 ```
+
+# Check if Dynamic Product Page
+```
+$test = dbc_is_db_product();
+
+```
+`$test` will equal `true` if it is a database product page, or `false` if it is not.
