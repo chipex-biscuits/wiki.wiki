@@ -38,6 +38,12 @@ This will return an array of years in JSON format, e.g.,
 ]
 ```
 
+Being the starting dropdown, years can also be hardcoded into your template using the following function:
+```
+$years = dbc_dropdown_list_all_years();
+
+```
+
 #### Manufacturers
 ```
 /wp-json/db-dropdowns/v1/manufacturers/<year>
