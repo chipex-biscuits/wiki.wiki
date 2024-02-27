@@ -58,11 +58,11 @@ $test = dbc_is_db_product();
 
 # Get Manufacturer Logo
 ### Function
-Returns false if doesn't exist or error, and array containing image data if exists.
+Returns `false` if doesn't exist or error, and array containing image data if exists.
 ```
 $image = dbc_get_logo('bmw');
 ```
-Returns
+On success, returns:
 ```
 [
   "image_id" => "41",
