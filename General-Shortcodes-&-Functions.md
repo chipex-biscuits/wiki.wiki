@@ -62,3 +62,12 @@ Returns false if doesn't exist or error, and array containing image data if exis
 ```
 $image = dbc_get_logo('bmw');
 ```
+Returns
+```
+[
+  "image_id" => "41",
+  "src" => "http://multisite.test/wp-content/uploads/2023/12/bmw_white.png",
+  "width" => 300,
+  "height" => 300
+]
+```
