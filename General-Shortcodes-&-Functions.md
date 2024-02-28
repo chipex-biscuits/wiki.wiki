@@ -71,3 +71,49 @@ On success, returns:
   "height" => 300
 ]
 ```
+
+# Get Manufacturer, Model or Product Page Data
+There are more specific functions for some of this data, but most of the data related to the page can be retrieved using the following functions.
+
+### Manufacturer Page
+```
+$manufacturer_page = dbc_get_manufacturer_page();
+
+// returns
+[
+  "brand" => "BMW",
+  "brand_slug" => "bmw"
+]
+```
+
+### Model Page
+```
+$model_page = dbc_get_model_page();
+
+// returns
+[
+  "brand" => "BMW",
+  "brand_slug" => "bmw",
+  "model" => "1-Series",
+  "model_slug" => "1-series",
+  "year" => NULL // this will show if year is set
+]
+```
+
+### Product Page
+```
+$product_page = dbc_get_product_page();
+
+// returns
+[
+  "brand" => "BMW"
+  "brand_slug" => "bmw"
+  "manufacturer" => "BMW"
+  "manufacturer_slug" => "bmw"
+  "colour" => "Crystal White Pearl Tricoat"
+  "colour_slug" => "crystal-white-pearl-tricoat-b96-b97-c02"
+  "colour_code" => "B96/B97/C02"
+  "colour_hex" => "#F9FBFD"
+  "colour_tricoat" => "1"
+]
+```
