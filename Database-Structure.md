@@ -1,5 +1,31 @@
 This is the decided database structure at present.  It also talks briefly about theorized scalability of servers.
 
+```mermaid
+classDiagram
+    EC2Webserver_1 <--> RDSDatabaseServer
+    EC2Webserver_2 <--> RDSDatabaseServer
+    BackendServer <--> RDSDatabaseServer
+
+    class EC2Webserver_1{
+        WordPress files
+        Media files
+    }
+    class EC2Webserver_2{
+        WordPress files
+        Media files???
+    }
+    class RDSDatabaseServer{
+        WPDB WordPress database
+        WPDB Copy database
+        PDDB Paint Database UK
+        PDDB Paint Database US
+        PDDB Paint Database ...
+    }
+    class BackendServer{
+        WordPress files
+    }
+```
+
 # Servers / Components
 - Webserver (EC2)
 - Database Server (RDS)
