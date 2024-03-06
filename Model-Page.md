@@ -65,7 +65,7 @@ $colours = dbc_model_copy('colour-list');
 </ul>
 ```
 
-## 1. Year List
+## 2. Year List
 ### year-list
 
 ##### Functional
