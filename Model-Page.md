@@ -64,3 +64,48 @@ $colours = dbc_model_copy('colour-list');
   ...
 </ul>
 ```
+
+## 1. Year List
+### year-list
+
+##### Functional
+
+```php
+$years = dbc_model_copy('year-list');
+
+// returns an array eg. below
+[
+  [
+    "name" => 2008,
+    "slug" => 2008,
+    "url" => "/brands/bmw/1-series?year=2008"
+  ]
+  ...
+]
+```
+
+##### Shortcode
+
+```html
+[chipex-model type="year-list"]
+
+<!-- outputs html image element as below -->
+<ul>
+  <li>
+    <a href="/testing/bmw/1-series?year=2013">
+      <div>2013</div>
+    </a>
+  </li>
+  <li>
+    <a href="/testing/bmw/1-series?year=2012">
+      <div>2012</div>
+    </a>
+  </li>
+  <li>
+    <a href="/testing/bmw/1-series?year=2011">
+      <div>2011</div>
+    </a>
+  </li>
+  ...
+</ul>
+```
