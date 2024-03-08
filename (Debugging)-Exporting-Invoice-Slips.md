@@ -1,3 +1,5 @@
+## Generating Invoices
+
 From the WooCommerce orders page `./wp-admin/admin.php?page=wc-orders`, you can generate PDF invoices for a number of orders.
 
 ![image](https://github.com/neilzilla/chipex-db-colours/assets/13833017/a558e3a4-7858-4c23-bad1-d0c2d604b133)
@@ -31,3 +33,7 @@ Return as JSON: add `&dbc_debug=json`
 ```
 
 Return as HTML: add `&dbc_debug=html`
+
+## Getting WooCommerce data
+
+See <https://stackoverflow.com/questions/39401393/how-to-get-woocommerce-order-details/44708344#44708344> or otherwise to see how to get all WooCommerce data.
