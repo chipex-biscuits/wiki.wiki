@@ -1,3 +1,24 @@
+# Non Visible
+### seo-description
+
+##### Functional
+
+```php
+$logo = dbc_manufacturer_copy('seo-description');
+
+// returns a string as below
+"Something something BMW touch up paint...."
+```
+
+##### Shortcode
+
+```html
+[chipex-manufacturer type="seo-description1"]
+
+<!-- outputs plain text as below -->
+Something something BMW touch up paint....
+```
+
 
 ![Pasted image 20231211144722](https://github.com/neilzilla/chipex-db-colours/assets/903045/1044940c-fe5b-4fc3-9da7-0fff82ed58a1)
 
