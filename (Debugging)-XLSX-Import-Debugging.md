@@ -4,6 +4,7 @@ Here are some spreadsheets which are badly formatted, to test the XLSX import pr
 
 ## manufacturer copy
 
+Duplicate Column `logo`
 [manufacturer-copy-working.xlsx](https://github.com/neilzilla/chipex-db-colours/files/14213567/manufacturer-copy-working.xlsx)
 
 [manufacturer-copy-121212121.xlsx](https://github.com/neilzilla/chipex-db-colours/files/14213568/manufacturer-copy-121212121.xlsx)
