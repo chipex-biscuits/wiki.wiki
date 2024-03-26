@@ -11,6 +11,12 @@ $data = dbc_get_all_manufacturers();
     "manufacturer" => "Acura",
     "manufacturer_slug" => "acura",
     "logo" => [
+      "src"=> "http://multisite.test/wp-content/uploads/2023/12/bmw_black.png",
+      "width" => 300,
+      "height" => 300,
+      "resized" => false
+    ],
+    "alt_logo" => [
       "src"=> "http://multisite.test/wp-content/uploads/2023/12/bmw_white.png",
       "width" => 300,
       "height" => 300,
@@ -22,6 +28,7 @@ $data = dbc_get_all_manufacturers();
     "manufacturer" => "Alfa Romeo",
     "manufacturer_slug" => "alfa-romeo",
     "logo" => NULL,
+    "alt_logo" => NULL,
     "url" => "http://multisite.test/testing/alfa-romeo"
   ],
   ...
