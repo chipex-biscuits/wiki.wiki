@@ -71,6 +71,10 @@ Returns `false` if doesn't exist or error, and array containing image data if ex
 ```
 $image = dbc_get_logo('bmw');
 ```
+Or, white logo
+```
+$image = dbc_get_alt_logo('bmw');
+```
 On success, returns:
 ```
 [
