@@ -1,6 +1,8 @@
 # All Manufacturer Data
 ### Function
 Returns an array of manufacturers and their data, including logo src and url links to manufacturer pages.
+>[!NOTE]
+Alt logo is white
 ```
 // function dbc_get_all_manufacturers()
 $data = dbc_get_all_manufacturers();
