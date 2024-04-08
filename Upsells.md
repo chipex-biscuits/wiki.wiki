@@ -1,0 +1,8 @@
+# Basket Upsell
+
+[Link to design](https://github.com/neilzilla/chipex-db-colours/files/14907338/Chipex-Web-CartPage-1.pdf)
+
+![image](https://github.com/neilzilla/chipex-db-colours/assets/903045/2d5053a1-9890-49d4-b2f0-89be9305f8eb)
+
+Enable this by adding a paragraph block **inside the left column** of the cart block on the basket page with the shortcode `[chipex-cart-upsell]`.
+![image](https://github.com/neilzilla/chipex-db-colours/assets/903045/27556bf7-c696-4c21-8c19-d471ddc18547)
