@@ -23,7 +23,51 @@ The majority of data is provided by these shortcodes and their accompanying func
 
 These will return empty strings if used on non model pages.
 
-## 1. Colour List
+## 1. Model Heading
+### model-heading
+
+##### Functional
+
+```php
+$colours = dbc_model_copy('model-heading');
+
+// returns a string eg. below
+"This is the model page"
+```
+
+##### Shortcode
+
+```html
+[chipex-model type="model-heading"]
+
+<!-- outputs text element as below -->
+"This is the model page"
+```
+
+## 2. Model Content
+### model-content
+
+##### Functional
+
+```php
+$colours = dbc_model_copy('model-content');
+
+// returns a string eg. below
+"This is the model page content<br>
+Example text"
+```
+
+##### Shortcode
+
+```html
+[chipex-model type="model-content"]
+
+<!-- outputs text element as below -->
+"This is the model page content<br>
+Example text"
+```
+
+## 3. Colour List
 ### colour-list
 
 ##### Functional
@@ -65,7 +109,7 @@ $colours = dbc_model_copy('colour-list');
 </ul>
 ```
 
-## 2. Year List
+## 4. Year List
 ### year-list
 
 ##### Functional
