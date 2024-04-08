@@ -6,3 +6,5 @@
 
 Enable this by adding a paragraph block **inside the left column** of the cart block on the basket page with the shortcode `[chipex-cart-upsell]`.
 ![image](https://github.com/neilzilla/chipex-db-colours/assets/903045/27556bf7-c696-4c21-8c19-d471ddc18547)
+
+![image](https://github.com/neilzilla/chipex-db-colours/assets/903045/5cabc6e7-2364-4bb3-9e1e-6948d0a31a58)
