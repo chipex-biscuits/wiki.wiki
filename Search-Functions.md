@@ -83,6 +83,21 @@ Append the following query variables to this url:
 
 `paint_search` for the search term
 
-`paint_page` for the paginated page
+`paint_page` for the paginated page (optional)
+
+`paint_manufacturer` to search within a manufacturer (this is manufacturer slug) (optional)
 
 e.g., `http://chipex.test/search/?paint_search=369&paint_page=2`
+e.g., `http://chipex.test/search/?paint_search=369&paint_page=1&paint_manufacturer=renault`
+
+A simple search form can be created as such
+```
+<form method="/search-template" action="GET">
+  <input type="hidden" name="paint_manufacturer">
+  <input type="text" name="paint_search">
+  <button type="submit">Search</button>
+</form>
+```
+
+An example of a search input with a dropdown to select manufacturer can be found here
+https://github.com/neilzilla/chipex-db-colours/blob/7452d1d8f53c495e894abba8fa7fa5cc37755b73/templates/test-search-box.php#L1-L15
