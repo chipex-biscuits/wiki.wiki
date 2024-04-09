@@ -99,5 +99,4 @@ A simple search form can be created as such
 </form>
 ```
 
-An example of a search input with a dropdown to select manufacturer can be found here
-https://github.com/neilzilla/chipex-db-colours/blob/7452d1d8f53c495e894abba8fa7fa5cc37755b73/templates/test-search-box.php#L1-L15
+An example of a search input with a dropdown to select manufacturer can be found [here](https://github.com/neilzilla/chipex-db-colours/blob/7452d1d8f53c495e894abba8fa7fa5cc37755b73/templates/test-search-box.php#L1-L15)
