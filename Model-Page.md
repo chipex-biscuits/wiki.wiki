@@ -44,30 +44,52 @@ $colours = dbc_model_copy('model-heading');
 "This is the model page"
 ```
 
-## 2. Model Content
-### model-content
+## 2. Model Content Top
+### model-content-top
 
 ##### Functional
 
 ```php
-$colours = dbc_model_copy('model-content');
+$colours = dbc_model_copy('model-content-top');
 
 // returns a string eg. below
-"This is the model page content<br>
+"This is the model page content for the top of the page<br>
 Example text"
 ```
 
 ##### Shortcode
 
 ```html
-[chipex-model type="model-content"]
+[chipex-model type="model-content-top"]
 
 <!-- outputs text element as below -->
-"This is the model page content<br>
+"This is the model page content for the top of the page<br>
+Example text"
+```
+## 3. Model Content Bottom
+### model-content-bottom
+
+##### Functional
+
+```php
+$colours = dbc_model_copy('model-content-bottom');
+
+// returns a string eg. below
+"This is the model page content for the bottom of the page<br>
 Example text"
 ```
 
-## 3. Colour List
+##### Shortcode
+
+```html
+[chipex-model type="model-content-bottom"]
+
+<!-- outputs text element as below -->
+"This is the model page content for the bottom of the page<br>
+Example text"
+```
+
+## 4. Colour List
 ### colour-list
 
 ##### Functional
