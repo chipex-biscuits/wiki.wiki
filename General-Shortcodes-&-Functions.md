@@ -40,6 +40,10 @@ $data = dbc_get_all_manufacturers();
 ```
 [chipex-manufacturers]
 ```
+...or for motorbikes
+```
+[chipex-manufacturers vehicle_type="motorbike"]
+```
 This outputs an unordered list element containing links with titles and logos to each manufacturer page.
 ```
 <ul>
