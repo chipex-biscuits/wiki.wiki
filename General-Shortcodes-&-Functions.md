@@ -1,11 +1,11 @@
 # All Manufacturer Data
 ### Function
-Returns an array of manufacturers and their data, including logo src and url links to manufacturer pages.
+Returns an array of manufacturers and their data, including logo src and url links to manufacturer pages.  Vehicle type can be 'car' or 'motorbike', defaults to 'car' if none provided.
 >[!NOTE]
 Alt logo is white
 ```
-// function dbc_get_all_manufacturers()
-$data = dbc_get_all_manufacturers();
+// function dbc_get_all_manufacturers($vehicle_type)
+$data = dbc_get_all_manufacturers('car');
 
 // returns
 [
@@ -72,8 +72,11 @@ $test = dbc_is_db_product();
 # Get Manufacturer Logo
 ### Function
 Returns `false` if doesn't exist or error, and array containing image data if exists.
+Second argument is vehicle type.
+Vehicle type can be 'car' or 'motorbike', defaults to 'car' if none provided.
+
 ```
-$image = dbc_get_logo('bmw');
+$image = dbc_get_logo('bmw', 'car');
 ```
 Or, white logo
 ```
@@ -99,7 +102,8 @@ $manufacturer_page = dbc_get_manufacturer_page();
 // returns
 [
   "brand" => "BMW",
-  "brand_slug" => "bmw"
+  "brand_slug" => "bmw",
+  "vehicle_type" => "car"
 ]
 ```
 
@@ -113,6 +117,7 @@ $model_page = dbc_get_model_page();
   "brand_slug" => "bmw",
   "model" => "1-Series",
   "model_slug" => "1-series",
+  "vehicle_type" => "car",
   "year" => NULL // this will show if year is set
 ]
 ```
@@ -131,6 +136,7 @@ $product_page = dbc_get_product_page();
   "colour_slug" => "crystal-white-pearl-tricoat-b96-b97-c02"
   "colour_code" => "B96/B97/C02"
   "colour_hex" => "#F9FBFD"
-  "colour_tricoat" => "1"
+  "colour_tricoat" => "1",
+  "vehicle_type" => "car"
 ]
 ```
