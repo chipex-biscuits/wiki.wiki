@@ -93,6 +93,14 @@ For example, a database called `chipex-local`
 cat <queries.log> | awk -F '##!!##' '/^chipex-local/'
 ```
 
+#### Sort queries by query time
+
+To sort, prepend a value to the start and then use `sort -n` (-n for numeric). For example, by query time
+
+```bash
+cat queries-__.log | awk -F '##!!##' '{print $3 " ##!!##" $0}' | sort -n 
+```
+
 ### A more automatic process
 
 A command could be combined using, for example, `curl` to request the page, and then appending a log file parsing command (like `curl ...; cat <queries.log>`). I have not got this to work, and there may be race conditions as PHP takes a second to write the `<queries.log>` file. Slightly more manually is OK for now.
