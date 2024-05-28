@@ -44,13 +44,13 @@ This makes the [`wpdc` object](https://developer.wordpress.org/reference/classes
 The format of this log file is, where all times are in seconds:
 
 ```csv
-database name ;; query ;; query_time ;; query_callstack ;; query_start ;; query_data ;; "Array"
+database name ##!!## query ##!!## query_time ##!!## query_callstack ##!!## query_start ##!!## query_data ##!!## "Array"
 ```
 
 Example:
 
 ```csv
-chipex-local;;SELECT option_name, option_value FROM wp_options WHERE autoload = 'yes';;0.002457857131958;;require('wp-blog-header.php'), require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), wp_not_installed, is_blog_installed, wp_load_alloptions;;1707845069.8172;;Array
+chipex-local##!!##SELECT option_name, option_value FROM wp_options WHERE autoload = 'yes'##!!##0.002457857131958##!!##require('wp-blog-header.php'), require_once('wp-load.php'), require_once('wp-config.php'), require_once('wp-settings.php'), wp_not_installed, is_blog_installed, wp_load_alloptions##!!##1707845069.8172##!!##Array
 ```
 
 ### Metrics
