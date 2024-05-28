@@ -64,13 +64,13 @@ For example:
 i.e., the difference between "first request start time" and "last request start time"
 
 ```bash
-cat <queries.log> | awk -F ';;' 'NR == 1 {first = $5} {last=$5} END {print last - first}'
+cat <queries.log> | awk -F '##!!##' 'NR == 1 {first = $5} {last=$5} END {print last - first}'
 ```
 
 #### Get summed time for all requests
 
 ```bash
-cat <queries.log> | awk -F ';;' '{sum += $3} END {print sum}'
+cat <queries.log> | awk -F '##!!##' '{sum += $3} END {print sum}'
 ```
 
 #### Show all queries with `WP_DCB...` in the call stack
@@ -82,7 +82,7 @@ cat <queries.log> | grep "WP_DBC"
 #### Get summed time for all queries with `WP_DCB...` in the call stack
 
 ```bash
-cat <queries.log> | grep "WP_DBC" | awk -F ';;' '{sum += $3} END {print sum}'
+cat <queries.log> | grep "WP_DBC" | awk -F '##!!##' '{sum += $3} END {print sum}'
 ```
 
 #### Show all queries relating to specific database
@@ -90,7 +90,7 @@ cat <queries.log> | grep "WP_DBC" | awk -F ';;' '{sum += $3} END {print sum}'
 For example, a database called `chipex-local`
 
 ```bash
-cat <queries.log> | awk -F ';;' '/^chipex-local/'
+cat <queries.log> | awk -F '##!!##' '/^chipex-local/'
 ```
 
 ### A more automatic process
