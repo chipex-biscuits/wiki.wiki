@@ -16,6 +16,7 @@ This is the same regardless of environment, the only difference will be the serv
   - chipex.conf
   - chipex-le-ssl.conf
 6. Refresh/re request SSL cert `sudo certbot` on the server, choose all domains and the Expand option.
+
 7. If it's not already set up, in the wp-config.php file, add the following define
 - `define("COOKIE_DOMAIN", $_SERVER["HTTP_HOST"] );`
 
