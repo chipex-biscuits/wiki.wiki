@@ -1,5 +1,31 @@
 # Database and Friends
 
+## The website(s) and colour databases
+Each website can connect to a different colour database, this allows for us to have regional differences in our products.
+
+On the live site, all our databases are on the same server, and we can select which database we wish to use by name. We do this in the DB Colour Pages -> General Config menu page.
+![image](https://github.com/chipex-biscuits/wiki/assets/903045/c707afc9-3ca7-4104-bc7c-14af877c38a3)
+
+On our staging sites or local sites, we can set an external database to use via a db_config.php file, which should be placed in the db_colours plugin folder.
+It should define a variable as shown below:
+```php
+<?php
+    $db_config = [
+        "host" => "database-1.rds.amazonaws.com",
+        "name" => "colours_db",
+        "username" => "admin",
+        "password" => "82dj892j892"
+    ];
+```
+
+When this is set up correctly, the General Config page will show as below.
+![image](https://github.com/chipex-biscuits/wiki/assets/903045/0cd5d852-9f40-48b5-b65d-1e8e5e450990)
+When using a db_config.php file, the database name in the above image is ignored.
+
+If using a multisite, using db_config.php will mean you can only use the database set up in this file across all sites - this is fine for staging most of the time.
+When using a multisite with the database name config, this is saved per site and allows us to use a different database per site.
+
+
 ## Connecting to the database via a port tunnel
 
 Given a database config such as:
