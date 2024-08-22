@@ -57,6 +57,10 @@ Returned array:
   "next_page_link" => "http://multisite.test/search/?paint_search=arctic&paint_page=3", // or null if current page is last
   "prev_page" => 1,  // or null if current page is first
   "prev_page_link" => "http://multisite.test/search/?paint_search=arctic&paint_page=1", // or null if current page is first
+  "first_page" => 1,
+  "first_page_link" => "http://multisite.test/search/?paint_search=arctic&paint_page=1",
+  "last_page" => 4,
+  "last_page_link" => "http://multisite.test/search/?paint_search=arctic&paint_page=4",
   "results" => [
     [
       "manufacturer" => "Chevrolet",
