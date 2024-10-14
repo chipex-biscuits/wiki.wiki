@@ -4,16 +4,21 @@ There is a shortcode for **demonstration purposes only**, if this ends up being 
 ```
 [test-dropdowns]
 ```
-This shortcode will display three dropdowns and a submit button, to demonstrate the search functionality.
+This shortcode will display four dropdowns and a submit button, to demonstrate the search functionality.
 It also contains a plain javascript example of how to implement the below endpoints.
 
 ## Endpoints
 We have three endpoints, each providing data in json format to generate the dropdowns.
 `<manufacturer>` in the below examples are manufacturer slugs, not the formatted names.
 
+The `v1` endpoints return data for all vehicle types. The `v2` endpoints filter by vehicle type.
+
+The API should always be called with a trailing slash when caching is desired.
+
 #### Years
 ```
-/wp-json/db-dropdowns/v1/years
+/wp-json/db-dropdowns/v1/years/
+/wp-json/db-dropdowns/v2/years/<vehicle_type>/
 ```
 This will return an array of years in JSON format, e.g.,
 ```
@@ -40,13 +45,16 @@ This will return an array of years in JSON format, e.g.,
 
 Being the starting dropdown, years can also be hardcoded into your template using the following function:
 ```
+# for all vehicle types
 $years = dbc_dropdown_list_all_years();
-
+# for specific vehicle type
+$years = $wp_dbc_db_data->get_all_years($vehicle_type);
 ```
 
 #### Manufacturers
 ```
-/wp-json/db-dropdowns/v1/manufacturers/<year>
+/wp-json/db-dropdowns/v1/manufacturers/<year>/
+/wp-json/db-dropdowns/v2/manufacturers/<vehicle_type>/<year>/
 ```
 This will return an array of manufacturers for the year specified in JSON format, e.g.,
 ```
@@ -72,26 +80,35 @@ This will return an array of manufacturers for the year specified in JSON format
 
 #### Models
 ```
-/wp-json/db-dropdowns/v1/models/<year>/<manufacturer>
+/wp-json/db-dropdowns/v1/models/<year>/<manufacturer>/
+/wp-json/db-dropdowns/v2/models/<vehicle_type>/<year>/<manufacturer>/
 ```
-This will return an array of manufacturers for the year specified in JSON format, e.g.,
+This will return an array of mdoels for the year specified in JSON format, e.g.,
 ```
 [
     {
         "name": "A4",
-        "slug": "a4"
+        "slug": "a4",
+        "vehicle_type": "car",
+        "prefix": "brands"
     },
     {
         "name": "A6",
-        "slug": "a6"
+        "slug": "a6",
+        "vehicle_type": "car",
+        "prefix": "brands"
     },
     {
         "name": "A8",
-        "slug": "a8"
+        "slug": "a8",
+        "vehicle_type": "car",
+        "prefix": "brands"
     },
     {
         "name": "Allroad",
-        "slug": "allroad"
+        "slug": "allroad",
+        "vehicle_type": "car",
+        "prefix": "brands"
     },
     ...
 ]
