@@ -48,7 +48,7 @@ Being the starting dropdown, years can also be hardcoded into your template usin
 # for all vehicle types
 $years = dbc_dropdown_list_all_years();
 # for specific vehicle type
-$years = $wp_dbc_db_data->get_all_years($vehicle_type);
+$years = dbc_dropdown_list_all_years($vehicle_type);
 ```
 
 #### Manufacturers
