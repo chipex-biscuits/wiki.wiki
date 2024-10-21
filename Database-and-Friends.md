@@ -61,7 +61,13 @@ To enable database logging, add/change a line in `wp-config.php`
 define('SAVEQUERIES', true);
 ```
 
-This makes the [`wpdc` object](https://developer.wordpress.org/reference/classes/wpdb/) log database calls to an array, and then [this code](https://github.com/neilzilla/chipex-db-colours/blob/bf53a59fcb0329ebcedb9f60fc48aae74958bd3c/lib/db_data.php#L34-L65) concatenates the data to a log file called `queries.log` in the WordPress root.
+This makes the [`wpdc` object](https://developer.wordpress.org/reference/classes/wpdb/) log database calls to an array, and then [this code](https://github.com/neilzilla/chipex-db-colours/blob/bf53a59fcb0329ebcedb9f60fc48aae74958bd3c/lib/db_data.php#L34-L65) concatenates the data to a log file.
+
+Note that you must send the header `X-BISCUITS-DEBUG-DUMP: 1` (or an arbitrary value) to enable the logging. For example, to log the homepage:
+
+```bash
+curl --header "X-BISCUITS-DEBUG-DUMP: 1" "https://chipex.biscuits.build/" > /dev/null
+```
 
 ### Generating a log file
 
