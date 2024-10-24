@@ -1,3 +1,18 @@
+# Vehicle Types
+
+```php
+// get all possible vehicle types
+$vehicle_types = dbc_get_all_vehicle_types()
+
+// get all currently enabled vehicle types
+$vehicle_types = function dbc_get_enabled_vehicle_types()
+
+// return values look like [
+//        "car",
+//        "motorbike"
+//    ];
+```
+
 # All Manufacturer Data
 ### Function
 Returns an array of manufacturers and their data, including logo src and url links to manufacturer pages.  Vehicle type can be 'car' or 'motorbike', defaults to 'car' if none provided.
