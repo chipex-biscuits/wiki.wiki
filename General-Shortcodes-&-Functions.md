@@ -13,6 +13,31 @@ $vehicle_types = function dbc_get_enabled_vehicle_types()
 //    ];
 ```
 
+## translating vehicle type names
+
+use `dbc_get_vehicle_type_localisation($vehicle_type, $plural=false)` like
+
+```php
+dbc_get_vehicle_type_localisation("car"); // "car" / "auto" / "voiture" / etc
+dbc_get_vehicle_type_localisation("car", false); // "car" / "auto" / "voiture" / etc
+dbc_get_vehicle_type_localisation("car", true); // "cars" / "autos" / "voitures" / etc
+dbc_get_vehicle_type_localisation("motorbike", true); // "motorbikes" / "motos" / etc
+```
+
+```php
+$current_vehicle_types = dbc_get_enabled_vehicle_types();
+$vehicles = [];
+foreach ($current_vehicle_types as $index => $vt) {
+	$translation = dbc_get_vehicle_type_localisation($vt, true);
+	$vehicles[$translation] = $vt;
+}
+// $vehicles = [
+//   "cars" => "car",
+//   "motorbikes" => "motorbike",
+// ]
+```
+
+
 # All Manufacturer Data
 ### Function
 Returns an array of manufacturers and their data, including logo src and url links to manufacturer pages.  Vehicle type can be 'car' or 'motorbike', defaults to 'car' if none provided.
