@@ -3,7 +3,7 @@ When dealing with dynamic data, be it manufacturers, models or products, we can 
 
 Each dynamic page url follows this hierarchey
 ```
-/<dynamic-prefix>/<manufacturer>/<model-or-colour>
+/<dynamic-prefix>/<manufacturer>/<model-or-colour>/
 ```
 
 ## Examples
