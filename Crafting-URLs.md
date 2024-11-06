@@ -21,7 +21,7 @@ BMW 1 Series model page
 
 BMW Crystal White Pearl Tricoat product page
 ```
-/brands/bmw/crystal-white-pearl-tricoat-b96-b97-c02
+/brands/bmw/crystal-white-pearl-tricoat-b96-b97-c02/
 ```
 
 ## Prefix function
