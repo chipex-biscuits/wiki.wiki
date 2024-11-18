@@ -43,6 +43,10 @@ When used on the correct search page, this function will parse the query string 
 
 Example url: `http://chipex.test/search/?paint_search=arctic&paint_page=2`
 
+change the `De-duplicate colours with images` setting on the plugin settings pages to split colours by distinct `image_path`s.
+
+`image_path` must be prepended with the relevant CDN where the images are hosted, i.e., `https://cdn.chipex.com/bicycle/` for bicycle images.
+
 Returned array:
 ```
 [
@@ -71,7 +75,8 @@ Returned array:
       "colour_slug" => "arctic-white-g8g-wa9567-10",
       "hex" => "#F9FBFD",
       "code" => "G8G/WA9567/10",
-      "years" => "1989,1990,1991,1992,1993,1994,1995,1996,1997,1998,1999,2000,2004,2005,2006,2007,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023"
+      "years" => "1989,1990,1991,1992,1993,1994,1995,1996,1997,1998,1999,2000,2004,2005,2006,2007,2008,2009,2010,2011,2012,2013,2014,2015,2016,2017,2018,2019,2020,2021,2022,2023",
+      "image_url" => "images2.giant-bicycles.com/w_2000,q_80/dbuqxmjgvgskfetsvk2g/2310162118.jpg"
     ],
     ...
   ]
