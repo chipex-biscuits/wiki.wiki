@@ -94,6 +94,10 @@ Example text"
 
 ##### Functional
 
+change the `De-duplicate colours with images` setting on the plugin settings pages to split colours by distinct `image_path`s.
+
+`image_path` must be prepended with the relevant CDN where the images are hosted, i.e., `https://cdn.chipex.com/bicycle/` for bicycle images.
+
 ```php
 $colours = dbc_model_copy('colour-list');
 
@@ -108,7 +112,8 @@ $colours = dbc_model_copy('colour-list');
     "colour_slug" => "alpine-white-300",
     "hex" => "#F9FBFD",
     "code" => "300",
-    "url" => "/brands/bmw/alpine-white-300/"
+    "url" => "/brands/bmw/alpine-white-300/",
+    "image_path" => "images2.giant-bicycles.com/w_2000,q_80/dbuqxmjgvgskfetsvk2g/2310162118.jpg"
   ]
   ...
 ]
