@@ -24,12 +24,12 @@ BMW Crystal White Pearl Tricoat product page
 /brands/bmw/crystal-white-pearl-tricoat-b96-b97-c02/
 ```
 
-## Prefix function
+## Get Url Slug function (previously dbc_get_prefix)
 In the above examples and wherever dynamic data is used it is normally obvious where the slugs for manufacturer and model pages originate.
 
 In order to get the prefix to build full urls, we have the below function.
 ```
-dbc_get_prefix()
+dbc_get_url_slug(<vehicle-type>)
 ```
 
 ## Building URLs
@@ -37,20 +37,20 @@ dbc_get_prefix()
 Using the above information, we can build a url in the following way.
 ```php
 // url /brands/bmw/1-series
-$prefix = $dbc_get_prefix();
+$prefix = $dbc_get_url_slug('car');
 $manufacturer = 'bmw'; // get this from manufacturer_slug from e.g., a colour
 $model = '1-series'; // get this from model_slug from e.g., a colour
 $url = "/$prefix/$manufacturer/$model/"; // always use trailing slash to avoid redirecting
 echo $url;
 
 // full url https://chipex.com/brands/bmw/1-series
-$prefix = $dbc_get_prefix();
+$prefix = $dbc_get_prefix('car');
 $manufacturer = 'bmw'; // get this from manufacturer_slug from e.g., a colour
 $model = '1-series'; // get this from model_slug from e.g., a colour
 $url = site_url("/$prefix/$manufacturer/$model/"); // site_url function will build full url
 echo $url;
 ```
-The colour data returned on a model page includes the url now.
+The colour data returned on a model page now includes the url.
 ```php
 $colours = dbc_model_copy('colour-list');
 foreach($colours as $colour){
