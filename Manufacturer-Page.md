@@ -1,3 +1,5 @@
+these shortcodes work on the manufacturer page (e.g., `/brands/acura/`) or the model page (e.g., `/brands/acura/legend/`)
+
 # Non Visible
 ### seo-description
 
