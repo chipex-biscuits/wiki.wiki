@@ -1,0 +1,3 @@
+## Mollie - SV
+Place in `/wp-content/languages/plugins/`
+[mollie-payments-for-woocommerce-sv_SE.zip](https://github.com/user-attachments/files/18348865/mollie-payments-for-woocommerce-sv_SE.zip)
