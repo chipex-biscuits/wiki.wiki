@@ -98,6 +98,8 @@ change the `De-duplicate colours with images` setting on the plugin settings pag
 
 `image_path` must be prepended with the relevant CDN where the images are hosted, i.e., `https://cdn.chipex.com/bicycle/` for bicycle images.
 
+This shortcode can also be used on the product page when there is only one model per-product. It will not work on the product page when there is more than one model with the same colour.
+
 ```php
 $colours = dbc_model_copy('colour-list');
 
