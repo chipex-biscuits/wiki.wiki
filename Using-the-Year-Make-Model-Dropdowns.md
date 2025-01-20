@@ -1,3 +1,4 @@
+# General Use
 ## Shortcode
 There is a shortcode for **demonstration purposes only**, if this ends up being used in the final site I will go apeshit.
 
@@ -13,12 +14,22 @@ We have three endpoints, each providing data in json format to generate the drop
 
 The `v1` endpoints return data for all vehicle types. The `v2` endpoints filter by vehicle type.
 
+**The V3 endpoints filter by multiple vehicle type, and default to 'car'. Please use these going forward. Multiple types are specified using a comma separated list**
+
 The API should always be called with a trailing slash when caching is desired.
 
 #### Years
 ```
 /wp-json/db-dropdowns/v1/years/
 /wp-json/db-dropdowns/v2/years/<vehicle_type>/
+
+// V3 examples
+/wp-json/db-dropdowns/v3/years
+/wp-json/db-dropdowns/v3/years/<vehicle_types>
+
+/wp-json/db-dropdowns/v3/years/car
+/wp-json/db-dropdowns/v3/years/car,motorbike
+
 ```
 This will return an array of years in JSON format, e.g.,
 ```
@@ -55,6 +66,15 @@ $years = dbc_dropdown_list_all_years($vehicle_type);
 ```
 /wp-json/db-dropdowns/v1/manufacturers/<year>/
 /wp-json/db-dropdowns/v2/manufacturers/<vehicle_type>/<year>/
+
+// V3 Examples
+/wp-json/db-dropdowns/v1/manufacturers/<year>
+/wp-json/db-dropdowns/v1/manufacturers/<year>/<vehicle_types>
+
+/wp-json/db-dropdowns/v1/manufacturers/2024
+/wp-json/db-dropdowns/v1/manufacturers/2024/car,motorbike
+/wp-json/db-dropdowns/v1/manufacturers/2024/motorbike
+
 ```
 This will return an array of manufacturers for the year specified in JSON format, e.g.,
 ```
@@ -82,8 +102,16 @@ This will return an array of manufacturers for the year specified in JSON format
 ```
 /wp-json/db-dropdowns/v1/models/<year>/<manufacturer>/
 /wp-json/db-dropdowns/v2/models/<vehicle_type>/<year>/<manufacturer>/
+
+// V3 Examples
+/wp-json/db-dropdowns/v1/models/<year>/<manufacturer>/
+/wp-json/db-dropdowns/v2/models/<year>/<manufacturer>/<vehicle_type>
+
+/wp-json/db-dropdowns/v1/models/2000/honda/
+/wp-json/db-dropdowns/v1/models/2000/honda/car
+/wp-json/db-dropdowns/v1/models/2000/honda/motorbike
 ```
-This will return an array of mdoels for the year specified in JSON format, e.g.,
+This will return an array of modelsfor the year specified in JSON format, e.g.,
 ```
 [
     {
@@ -131,3 +159,11 @@ It will also append the year onto the page title, e.g.,
 
 These pages have canonical links back to the standard model page for all years.
 
+# Version Differences
+## V1
+These are useable but deprecated. Please use V3.
+These are likely to bring back a mix of unfiltered results.
+## V2
+Like V1 but with the ability to filter by vehicle type (car, motorbike, bicycle, colour, depending what is in database).
+## V3 (Recommended)
+Works in a similar way to V2 but with optional, multiple vehicle types.  These are provided as a comma separated list.
