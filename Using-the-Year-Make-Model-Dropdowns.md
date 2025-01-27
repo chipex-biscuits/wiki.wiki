@@ -68,12 +68,12 @@ $years = dbc_dropdown_list_all_years($vehicle_type);
 /wp-json/db-dropdowns/v2/manufacturers/<vehicle_type>/<year>/
 
 // V3 Examples
-/wp-json/db-dropdowns/v1/manufacturers/<year>
-/wp-json/db-dropdowns/v1/manufacturers/<year>/<vehicle_types>
+/wp-json/db-dropdowns/v3/manufacturers/<year>
+/wp-json/db-dropdowns/v3/manufacturers/<year>/<vehicle_types>
 
-/wp-json/db-dropdowns/v1/manufacturers/2024
-/wp-json/db-dropdowns/v1/manufacturers/2024/car,motorbike
-/wp-json/db-dropdowns/v1/manufacturers/2024/motorbike
+/wp-json/db-dropdowns/v3/manufacturers/2024
+/wp-json/db-dropdowns/v3/manufacturers/2024/car,motorbike
+/wp-json/db-dropdowns/v3/manufacturers/2024/motorbike
 
 ```
 This will return an array of manufacturers for the year specified in JSON format, e.g.,
@@ -104,12 +104,12 @@ This will return an array of manufacturers for the year specified in JSON format
 /wp-json/db-dropdowns/v2/models/<vehicle_type>/<year>/<manufacturer>/
 
 // V3 Examples
-/wp-json/db-dropdowns/v1/models/<year>/<manufacturer>/
-/wp-json/db-dropdowns/v2/models/<year>/<manufacturer>/<vehicle_type>
+/wp-json/db-dropdowns/v3/models/<year>/<manufacturer>/
+/wp-json/db-dropdowns/v3/models/<year>/<manufacturer>/<vehicle_type>
 
-/wp-json/db-dropdowns/v1/models/2000/honda/
-/wp-json/db-dropdowns/v1/models/2000/honda/car
-/wp-json/db-dropdowns/v1/models/2000/honda/motorbike
+/wp-json/db-dropdowns/v3/models/2000/honda/
+/wp-json/db-dropdowns/v3/models/2000/honda/car
+/wp-json/db-dropdowns/v3/models/2000/honda/motorbike
 ```
 This will return an array of modelsfor the year specified in JSON format, e.g.,
 ```
