@@ -1,3 +1,5 @@
+The Google Product Feed is on `<site-url>/dbc-product-feed/google`
+
 # Fixing Incorrect SKUs
 In order to set the SKU on a product, select `Products` form the menu on the left.
 
