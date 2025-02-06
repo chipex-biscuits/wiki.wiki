@@ -22,3 +22,8 @@ From here, click on a manufacturer name to be taken to the edit page.
 Edit you copy and hit the save button to save (or alternatively, ctrl-enter will work).
 
 **Model Copy functions the same, but you will have to select you Manufacturer and then Model before reaching the Edit copy page**
+
+# Exporting Copy
+Before importing copy, it is best to learn how to export and the differences in exports.
+
+
