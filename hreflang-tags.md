@@ -1,6 +1,13 @@
 ## Description
 
-There is one hreflang spreadsheet, that looks like this. It's currently on the Chipex Shared Drive.
+There are two hreflang spreadsheets:
+
+- `HREFLANGS_MASTER_SPREADSHEET_CHIPEX.csv`
+- `HREFLANGS_MASTER_SPREADSHEET_TUPF.csv`
+
+They currently reside on the GitHub repository <https://github.com/chipex-biscuits/hreflangs>. Ask Neil or Alfie for access.
+
+They look like this.
 
 | en | x-default | en-AU | de | … |
 | --- | --- | --- | --- | --- |
