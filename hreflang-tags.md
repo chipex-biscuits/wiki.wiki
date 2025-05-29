@@ -51,5 +51,23 @@ Use a tool like <https://technicalseo.com/tools/hreflang/>.
 
 You may have to wait [an unspecified amount of time from a few minutes to a few days], as some sites (fr/de/se?) have a page cache that is long-lived. However, you might be able to verify the tags using your web browser just fine.
 
+## hreflang tags for dynamic pages
 
+Since the hreflang matrix has to be manually created, you must check that the pages you refer to in it actually exist (are not 404s), not to mention that they backlink properly.
 
+For the dynamic pages, this is a lot to check.
+
+To see the brands for WordPress pages, you can download the sitemaps, and do something like:
+
+```bash
+$ curl -s https://chipex.com/car-manufacturer-sitemap.xml | pcregrep -o1 '<loc>([^>]*)</loc>'
+https://chipex.com/brands/acura/
+https://chipex.com/brands/alfa-romeo/
+https://chipex.com/brands/amc/
+…
+$ curl -s https://chipex.com/car-manufacturer-sitemap.xml | pcregrep -o1 '<loc>([^>]*)</loc>' | pcregrep -o1 '([^\/]*)\/?$'
+acura
+alfa-romeo
+amc
+…
+```
