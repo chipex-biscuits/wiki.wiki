@@ -16,7 +16,7 @@ A URL and a language combines to be a list of hreflang tags, i.e., visiting http
 <link rel="alternate" hreflang="de" href="http://de.chipex.com/" />
 ```
 
-The titles are 
+The titles (languages) are either [ISO 639 language codes](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes) or a locale which is a combination of one [ISO 639 language codes](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes) and one [ISO 3166 country code](https://en.wikipedia.org/wiki/List_of_ISO_3166_country_codes).
 
 In this spreadsheet:
 
