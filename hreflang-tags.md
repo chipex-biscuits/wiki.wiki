@@ -47,9 +47,37 @@ In this spreadsheet:
 
 ## Checking hreflang tags are good
 
+### Using an online tool
+
 Use a tool like <https://technicalseo.com/tools/hreflang/>.
 
-You may have to wait [an unspecified amount of time from a few minutes to a few days], as some sites (fr/de/se?) have a page cache that is long-lived. However, you might be able to verify the tags using your web browser just fine.
+You may have to wait [an unspecified amount of time from a few minutes to a few days], as some sites (fr/de/se?) have a page cache that is long-lived. However, you might be able to verify the tags using your web browser just fine. This cache can also be reset upon request.
+
+### Using local scripting
+
+You can run something like this to quickly check all sites have what you expect.
+
+```bash
+sites='  
+  Shopify
+https://chipex.co.uk/
+https://au.chipex.com/
+https://chipex.es/
+  WordPress server 1
+https://chipex.com/
+https://eu.chipex.com/
+https://it.chipex.com/
+  WordPress server 2
+https://fr.chipex.com/
+https://se.chipex.com/
+https://de.chipex.com/'
+
+while read url; do
+  echo "${url}"
+  curl -s "${url}" | hxnormalize -x -l 240 | grep "HREFLANG" -A4
+  echo -e "\n"
+done <<<$(echo "${sites}" | grep '^[^ ]')
+```
 
 ## hreflang tags for dynamic pages
 
