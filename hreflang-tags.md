@@ -47,7 +47,9 @@ In this spreadsheet:
 
 ## Checking hreflang tags are good
 
-Use a tool like <https://technicalseo.com/tools/hreflang/>
+Use a tool like <https://technicalseo.com/tools/hreflang/>.
+
+You may have to wait [an unspecified amount of time from a few minutes to a few days], as some sites (fr/de/se?) have a page cache that is long-lived. However, you might be able to verify the tags using your web browser just fine.
 
 
 
