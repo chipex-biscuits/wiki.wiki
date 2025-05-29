@@ -31,3 +31,21 @@ In this spreadsheet:
   - for Shopify, this usually *does not* end in a slash `/` (apart from the root/homepage)
 
 ## Installing the hreflangs onto the sites
+
+### WordPress
+
+1. visit `/wp-admin/admin.php?page=hreflang_config`
+1. upload CSV/spreadsheet
+1. download to verify addition
+1. test by visiting a site from the spreadsheet and checking HREFLANG tags exist in `<head>`
+
+### Shopify
+
+1. send the updated spreadsheet to [Alfie](mailto:alfie@biscuits.digital) who will add it to the Shopify sites
+1. wait for confirmation
+1. test by visiting a site from the spreadsheet and checking HREFLANG tags exist in `<head>`
+
+
+
+
+
