@@ -45,7 +45,9 @@ In this spreadsheet:
 1. wait for confirmation
 1. test by visiting a site from the spreadsheet and checking HREFLANG tags exist in `<head>`
 
+## Checking hreflang tags are good
 
+Use a tool like <https://technicalseo.com/tools/hreflang/>
 
 
 
