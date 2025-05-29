@@ -1,3 +1,5 @@
+## Description
+
 There is one hreflang spreadsheet, that looks like:
 
 | en | x-default | en-AU | de | … |
@@ -18,6 +20,8 @@ A URL and a language combines to be a list of hreflang tags, i.e., visiting http
 
 The titles (languages) are either [ISO 639 language codes](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes) or a locale which is a combination of one [ISO 639 language codes](https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes) and one [ISO 3166 country code](https://en.wikipedia.org/wiki/List_of_ISO_3166_country_codes).
 
+## Spreadsheet/hreflang rules
+
 In this spreadsheet:
 
 - if a language appears, it should have one column without a country suffix (i.e., use `fr and fr-CA` *not* `fr-FR and fr-CA` alone)
@@ -25,3 +29,5 @@ In this spreadsheet:
 - hreflangs should use the "canonical" page
   - for WordPress, this usually ends in a slash `/`
   - for Shopify, this usually *does not* end in a slash `/` (apart from the root/homepage)
+
+## Installing the hreflangs onto the sites
