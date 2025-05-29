@@ -71,3 +71,16 @@ alfa-romeo
 amc
 …
 ```
+
+For the Shopify sites, you could do something like:
+
+```bash
+$ curl https://chipex.co.uk/pages/touch-up-paint | hxnormalize -x -l 240 | hxselect -s '\n' -c '.touch-up-paint-brand-section .touch-up-paint-brand-image a::attr(href)'
+https://chipex.co.uk/pages/acura
+https://chipex.co.uk/pages/alfa-romeo
+https://chipex.co.uk/pages/alpine
+$ curl https://chipex.co.uk/pages/touch-up-paint | hxnormalize -x -l 240 | hxselect -s '\n' -c '.touch-up-paint-brand-section .touch-up-paint-brand-image a::attr(href)' | sed 's+.*/++'
+acura
+alfa-romeo
+alpine
+```
