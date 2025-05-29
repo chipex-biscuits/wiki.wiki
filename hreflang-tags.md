@@ -6,3 +6,22 @@ There is one hreflang spreadsheet, that looks like:
 |https://chipex.co.uk/blogs/news|https://chipex.co.uk/blogs/news|https://au.chipex.com/blogs/news|https://de.chipex.com/blog/|…|
 |https://chipex.co.uk/pages/acura|https://chipex.co.uk/pages/acura|https://au.chipex.com/pages/manufacturer-acura|https://de.chipex.com/alle-automarken/acura/|…|
 |…|…|…|…|…|
+
+A URL and a language combines to be a list of hreflang tags, i.e., visiting http://de.chipex.com/ should generate the following hreflang tags:
+
+```html
+<link rel="alternate" hreflang="en" href="http://chipex.co.uk/" />
+<link rel="alternate" hreflang="x-default" href="http://chipex.co.uk/" />
+<link rel="alternate" hreflang="en-AU" href="http://au.chipex.com/" />
+<link rel="alternate" hreflang="de" href="http://de.chipex.com/" />
+```
+
+The titles are 
+
+In this spreadsheet:
+
+- if a language appears, it should have one column without a country suffix (i.e., use `fr and fr-CA` *not* `fr-FR and fr-CA` alone)
+- hreflangs should use HTTPS *not* HTTP
+- hreflangs should use the "canonical" page
+  - for WordPress, this usually ends in a slash `/`
+  - for Shopify, this usually *does not* end in a slash `/` (apart from the root/homepage)
