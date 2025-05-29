@@ -1,6 +1,6 @@
 ## Description
 
-There is one hreflang spreadsheet, that looks like:
+There is one hreflang spreadsheet, that looks like this. It's currently on the Chipex Shared Drive.
 
 | en | x-default | en-AU | de | … |
 | --- | --- | --- | --- | --- |
