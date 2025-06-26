@@ -37,7 +37,7 @@ Given a spreadsheet of "template copy", here's how to fill it into the copy spre
     1. reference Sheet1 headings with (row 2) `=$Sheet1.A1` and (row 3) `=A1=A2`
     1. change (insert/delete) headings to match
 1. in Sheet1
-    1. paste `=REGEX($Sheet2.D$4,"\( ?(brand|Brand) ?\)",$B67,"g")` (replace 67 with current row) across all non-image empty copy items (delete image columns so there is no danger of accidentally removing them?)
+    1. paste `=REGEX($Sheet2.D$4,"\( ?(brand|Brand) ?\)",$B67,"g")` (replace 67 with current row) (for models: `=REGEX(REGEX($Sheet2.F$4,"\( ?(brand|Brand) ?\)",$B852,"g"), "\( ?(model|Model) ?\)", $D852, "g")`) across all non-image empty copy items (delete image columns so there is no danger of accidentally removing them?)
     1. check each copy item (in case "(BRAND)" or something non-regex was replaced
     1. copy entire sheet and "paste special > values only"
 1. delete Sheet2
