@@ -27,17 +27,4 @@ Edit you copy and hit the save button to save (or alternatively, ctrl-enter will
 
 ![image](https://github.com/user-attachments/assets/9ae5d525-a9f8-4a08-b995-c2d67882dc7c)
 
-## Filling template copy
 
-Given a spreadsheet of "template copy", here's how to fill it into the copy spreadsheets for import.
-
-1. sort sheet by a piece of copy (to put items with no copy at the bottom)
-1. add a sheet with the template copy
-1. in Sheet2
-    1. reference Sheet1 headings with (row 2) `=$Sheet1.A1` and (row 3) `=A1=A2`
-    1. change (insert/delete) headings to match
-1. in Sheet1
-    1. paste `=REGEX($Sheet2.D$4,"\( ?(brand|Brand) ?\)",$B67,"g")` (replace 67 with current row) (for models: `=REGEX(REGEX($Sheet2.F$4,"\( ?(brand|Brand) ?\)",$B852,"g"), "\( ?(model|Model) ?\)", $D852, "g")`) across all non-image empty copy items (delete image columns so there is no danger of accidentally removing them?)
-    1. check each copy item (in case "(BRAND)" or something non-regex was replaced
-    1. copy entire sheet and "paste special > values only"
-1. delete Sheet2
