@@ -25,6 +25,6 @@ Edit you copy and hit the save button to save (or alternatively, ctrl-enter will
 
 # Exporting/Importing Copy
 
+See more (as well as all the copy spreadsheets) in <https://github.com/chipex-biscuits/dynamic-page-copy/>
+
 ![image](https://github.com/user-attachments/assets/9ae5d525-a9f8-4a08-b995-c2d67882dc7c)
-
-
