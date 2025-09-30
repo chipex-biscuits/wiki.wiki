@@ -9,7 +9,7 @@ This shortcode will display four dropdowns and a submit button, to demonstrate t
 It also contains a plain javascript example of how to implement the below endpoints.
 
 ## Endpoints
-We have three endpoints, each providing data in json format to generate the dropdowns.
+We have four endpoints, each providing data in json format to generate the dropdowns.
 `<manufacturer>` in the below examples are manufacturer slugs, not the formatted names.
 
 The `v1` endpoints return data for all vehicle types. The `v2` endpoints filter by vehicle type.
@@ -29,7 +29,6 @@ The API should always be called with a trailing slash when caching is desired.
 
 /wp-json/db-dropdowns/v3/years/car
 /wp-json/db-dropdowns/v3/years/car,motorbike
-
 ```
 This will return an array of years in JSON format, e.g.,
 ```
@@ -141,6 +140,51 @@ This will return an array of modelsfor the year specified in JSON format, e.g.,
     ...
 ]
 ```
+
+#### All
+
+```
+/wp-json/db-dropdowns/v3/all/car/
+/wp-json/db-dropdowns/v3/all/motorbike/
+```
+
+This returns a mega-combined format of all the data (ranging from 20 kb – 200 kb). It looks a bit like this:
+
+```json
+{
+    "years": [
+        1999, 2000, 2001, 2002, 2003, 2004
+    ],
+    "manufacturers": {
+        "acura": [
+            2000, 2001, 2002
+        ],
+        "audi": [
+            1999, 2002, 2003, 2004
+        ]
+    },
+    "models": {
+        "acura": {
+            "clx": [
+                2000, 2001
+            ],
+            "cl": [
+                2002
+            ]
+        },
+        "audi": {
+            "a1": [
+                1999
+            ],
+            "a2": [
+                2002, 2003, 2004
+            ]
+        }
+    }
+}
+```
+
+See <https://static.biscuits.digital/chipex/dropdowns/> ([index.html.txt](https://github.com/user-attachments/files/22621684/index.html.txt)) for a demo using this format.
 
 ## Results Page
 
