@@ -40,11 +40,11 @@ foreach ($current_vehicle_types as $index => $vt) {
 
 # All Manufacturer Data
 ### Function
-Returns an array of manufacturers and their data, including logo src and url links to manufacturer pages.  Vehicle type can be 'car' or 'motorbike', defaults to 'car' if none provided.
+Returns an array of manufacturers and their data, including logo src and url links to manufacturer pages.  Vehicle type can be 'car' or 'motorbike', defaults to 'car' if none provided. Model filter filters to only include manufacturers with the model slug provided (i.e., "wheel-colors")
 >[!NOTE]
 Alt logo is white
 ```
-// function dbc_get_all_manufacturers($vehicle_type)
+// function dbc_get_all_manufacturers($vehicle_type, $model_filter)
 $data = dbc_get_all_manufacturers('car');
 
 // returns
@@ -77,14 +77,17 @@ $data = dbc_get_all_manufacturers('car');
 ```
 
 ### Shortcode
+
 ```
 [chipex-manufacturers]
-```
-...or for motorbikes
-```
+# or for motorbikes
 [chipex-manufacturers vehicle_type="motorbike"]
+# or for wheel colors
+[chipex-manufacturers model_filter="wheel-colors"]
 ```
+
 This outputs an unordered list element containing links with titles and logos to each manufacturer page.
+
 ```
 <ul>
   <a href="http://multisite.test/testing/acura" data-bcup-haslogintext="no">
