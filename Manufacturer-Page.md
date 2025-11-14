@@ -167,23 +167,23 @@ For example, for the Chipex.COM template (numbers match the pictures below)
 - `seo-description`
 - 2 `hero-title`
 - 3 `hero-subtitle`
-- `kit-heading`
-- `kit-text`
-- `order-now`
-- `model-list-heading`
-- `how-it-works-heading`
-- `how-it-works-text`
-- `find-your-code-heading`
-- `find-your-code-text`
-- `where-to-find-heading`
-- `where-to-find-text`
-- `code-location-heading`
-- `code-location-text-1`
-- `code-location-model-heading`
-- `code-location-position-heading`
-- `code-location-text-2`
-- `faq-heading`
-- `faq-text`
+- 5 `kit-heading`
+- 6 `kit-text`
+- 7 `order-now`
+- 9 `model-list-heading`
+- 11 `how-it-works-heading`
+- 12 `how-it-works-text`
+- 13 `find-your-code-heading`
+- 14 `find-your-code-text`
+- 15 `where-to-find-heading`
+- 16 `where-to-find-text`
+- 17 `code-location-heading`
+- 18 `code-location-text-1`
+- 19 `code-location-model-heading`
+- 20 `code-location-position-heading`
+- 22 `code-location-text-2`
+- 24 `faq-heading`
+- 25 `faq-text`
 
 ### via PHP
 
@@ -207,7 +207,7 @@ There are a few of these, for example for the Chipex.COM template ((numbers matc
 
 - 1 `logo`
 - 4 `hero-image`
-- `kit-image`
+- 8 `kit-image`
 
 ### via PHP
 
@@ -237,7 +237,7 @@ $logo = dbc_manufacturer_copy('logo');
 
 Some shortcodes return multiple results, for example:
 
-- `code-location-images`
+- 23 `code-location-images`
 
 ### via PHP
 
