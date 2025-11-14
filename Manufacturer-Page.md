@@ -160,7 +160,7 @@ $logo = dbc_manufacturer_copy('faqs');
 
 ## Text codes
 
-There are many of these. They change per site-template (see the marked up PDF or the YAML schema file), and return plaintext
+There are many of these. They change per site-template (see the [marked up PDF](https://github.com/chipex-biscuits/dynamic-page-copy/tree/main/) or the [YAML schema files](https://github.com/chipex-biscuits/chipex-db-colours/tree/main/schema)), and return plaintext
 
 For example, for the Chipex.COM template (numbers match the pictures below)
 
