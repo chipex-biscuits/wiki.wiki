@@ -4,21 +4,24 @@ these shortcodes work on the manufacturer page (e.g., `/brands/acura/`) or the m
 	1. [model-list](#model-list)
 		1. [via PHP](#via-php)
 		2. [via WordPress shortcode](#via-wordpress-shortcode)
-	2. [code-locations](#code-locations)
+	2. [favourite-colours](#favourite-colours)
 		1. [via PHP](#via-php-1)
 		2. [via WordPress shortcode](#via-wordpress-shortcode-1)
-	3. [faqs](#faqs)
+	3. [code-locations](#code-locations)
 		1. [via PHP](#via-php-2)
 		2. [via WordPress shortcode](#via-wordpress-shortcode-2)
+	4. [faqs](#faqs)
+		1. [via PHP](#via-php-3)
+		2. [via WordPress shortcode](#via-wordpress-shortcode-3)
 2. [Text codes](#text-codes)
-	1. [via PHP](#via-php-3)
-	2. [via WordPress shortcode](#via-wordpress-shortcode-3)
-3. [Image codes](#image-codes)
 	1. [via PHP](#via-php-4)
 	2. [via WordPress shortcode](#via-wordpress-shortcode-4)
-4. [Multi codes](#multi-codes)
+3. [Image codes](#image-codes)
 	1. [via PHP](#via-php-5)
 	2. [via WordPress shortcode](#via-wordpress-shortcode-5)
+4. [Multi codes](#multi-codes)
+	1. [via PHP](#via-php-6)
+	2. [via WordPress shortcode](#via-wordpress-shortcode-6)
 
 
 ## Special Codes
@@ -50,10 +53,49 @@ $logo = dbc_manufacturer_copy('model-list');
 
 <!-- outputs list of models as html shown below -->
 <ul class="shortcode-model-list">
-	<li class="shortcode-model-list-item">
-		<a href="/testing/bmw/1-series" data-bcup-haslogintext="no">BMW 1-Series</a>
-	</li>
-	[...]
+    <li class="shortcode-model-list-item">
+        <a href="/testing/bmw/1-series" data-bcup-haslogintext="no">BMW 1-Series</a>
+    </li>
+    [...]
+</ul>
+```
+
+### favourite-colours
+
+This returns the 5 colours tagged as favourites in the colour database, or as a fallback, the 5 colours that appear the most in the database.
+
+#### via PHP
+
+```php
+$logo = dbc_manufacturer_copy('favourite-colours');
+
+// returns an array of arrays eg. below
+[
+  [
+    "manufacturer" => 'RENAULT',
+    "manufacturer_slug" => 'renault',
+    "colour" => 'ROUGE',
+    "colour_slug" => 'rouge-705',
+    "hex" => '#C52029',
+    "code" => '705',
+    "occurences" => '345',
+    "url" => '/brands/renault/rouge-705',
+  ],
+  [...]
+]
+```
+
+#### via WordPress shortcode
+
+```html
+[chipex-manufacturer type="favourite-colours"]
+
+<!-- outputs list of models as html shown below -->
+<ul class="shortcode-favourite-colours">
+    <li class="shortcode-favourite-colours-item">
+        <a href="/brands/renault/rouge-705">RENAULT ROUGE (705)</a>
+    </li>
+    [...]
 </ul>
 ```
 
@@ -67,8 +109,8 @@ $logo = dbc_manufacturer_copy('code-locations');
 // returns a string eg. below
 [
   [
-	  "model" => "1 - 3 - 5 - 6 -7 ",
-	  "position" => "ON THE ENGINE COLUMN / POST | DRIVER SIDE DOOR"
+      "model" => "1 - 3 - 5 - 6 -7 ",
+      "position" => "ON THE ENGINE COLUMN / POST | DRIVER SIDE DOOR"
   ],
   [
     "model" => "X3 - X5 - Z4"
@@ -85,22 +127,22 @@ $logo = dbc_manufacturer_copy('code-locations');
 
 <!-- outputs plain text as below -->
 <table class="paint-code-locations">
-	<thead>
-		<tr>
-			<td>Model</td>
-			<td>Position of the Colour Label</td>
-		</tr>
-	</thead>
-	<tbody>
-		<tr>
-			<td>1 - 3 - 5 - 6 -7 </td>
-			<td>ON THE ENGINE COLUMN / POST | DRIVER SIDE DOOR</td>
-		</tr>
-		<tr>
-			<td>X3 - X5 - Z4</td>
-			<td>INSIDE THE ENGINE COMPARTMENT</td>
-		</tr>
-	</tbody>
+    <thead>
+        <tr>
+            <td>Model</td>
+            <td>Position of the Colour Label</td>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>1 - 3 - 5 - 6 -7 </td>
+            <td>ON THE ENGINE COLUMN / POST | DRIVER SIDE DOOR</td>
+        </tr>
+        <tr>
+            <td>X3 - X5 - Z4</td>
+            <td>INSIDE THE ENGINE COMPARTMENT</td>
+        </tr>
+    </tbody>
 </table>
 ```
 
@@ -115,19 +157,19 @@ $logo = dbc_manufacturer_copy('faqs');
 [
   [
     "heading" => "This is a heading 1"
-	"text" => "This is some content for the FAQ 1"
+    "text" => "This is some content for the FAQ 1"
   ],
     [
     "heading" => "This is a heading 2"
-	"text" => "This is some content for the FAQ 2"
+    "text" => "This is some content for the FAQ 2"
   ],
   [
     "heading" => "This is a heading 3"
-	"text" => "This is some content for the FAQ 3"
+    "text" => "This is some content for the FAQ 3"
   ],
   [
     "heading" => "This is a heading 4"
-	"text" => "This is some content for the FAQ 4"
+    "text" => "This is some content for the FAQ 4"
   ]
 ]
 ```
@@ -139,22 +181,22 @@ $logo = dbc_manufacturer_copy('faqs');
 
 <!-- outputs plain text  as below -->
 <section class="shortcode-faqs">
-	<details class="faq-item">
-		<summary>This is a heading 1</summary>
-		<p>This is some content for the FAQ 1</p>
-	</details>
-	<details class="faq-item">
-		<summary>This is a heading 2</summary>
-		<p>This is some content for the FAQ 2</p>
-	</details>
-	<details class="faq-item">
-		<summary>This is a heading 3</summary>
-		<p>This is some content for the FAQ 3</p>
-	</details>
-	<details class="faq-item">
-		<summary>This is a heading 4</summary>
-		<p>This is some content for the FAQ 4</p>
-	</details>
+    <details class="faq-item">
+        <summary>This is a heading 1</summary>
+        <p>This is some content for the FAQ 1</p>
+    </details>
+    <details class="faq-item">
+        <summary>This is a heading 2</summary>
+        <p>This is some content for the FAQ 2</p>
+    </details>
+    <details class="faq-item">
+        <summary>This is a heading 3</summary>
+        <p>This is some content for the FAQ 3</p>
+    </details>
+    <details class="faq-item">
+        <summary>This is a heading 4</summary>
+        <p>This is some content for the FAQ 4</p>
+    </details>
 </section>
 ```
 
@@ -216,10 +258,10 @@ $logo = dbc_manufacturer_copy('logo');
 
 // returns an array eg. below
 [
-	"image_id"=> "41",
-	"src" => "http://multisite.test/wp-content/uploads/2023/12/bmw_white.png",
-	"width" => 300,
-	"height" => 300
+    "image_id"=> "41",
+    "src" => "http://multisite.test/wp-content/uploads/2023/12/bmw_white.png",
+    "width" => 300,
+    "height" => 300
 ]
 ```
 
@@ -269,12 +311,12 @@ $logo = dbc_manufacturer_copy('code-location-images');
 
 <!-- outputs plain text  as below -->
 <ul class="shortcode-code-location-images">
-	<li class="shortcode-code-location-images-item">
-		<img width="800" height="548" src="http://multisite.test/wp-content/uploads/2023/12/location-1.jpg" class="attachment-full size-full" alt="" decoding="async" loading="lazy" srcset="http://multisite.test/wp-content/uploads/2023/12/location-1.jpg 800w, http://multisite.test/wp-content/uploads/2023/12/location-1-300x206.jpg 300w, http://multisite.test/wp-content/uploads/2023/12/location-1-768x526.jpg 768w, http://multisite.test/wp-content/uploads/2023/12/location-1-600x411.jpg 600w" sizes="(max-width: 800px) 100vw, 800px" style="width:100%;height:68.5%;max-width:800px;">
-	</li>
-	<li class="shortcode-code-location-images-item">
-		<img width="500" height="485" src="http://multisite.test/wp-content/uploads/2023/12/location-2.jpg" class="attachment-full size-full" alt="" decoding="async" loading="lazy" srcset="http://multisite.test/wp-content/uploads/2023/12/location-2.jpg 500w, http://multisite.test/wp-content/uploads/2023/12/location-2-300x291.jpg 300w" sizes="(max-width: 500px) 100vw, 500px" style="width:100%;height:97%;max-width:500px;">
-	</li>
+    <li class="shortcode-code-location-images-item">
+        <img width="800" height="548" src="http://multisite.test/wp-content/uploads/2023/12/location-1.jpg" class="attachment-full size-full" alt="" decoding="async" loading="lazy" srcset="http://multisite.test/wp-content/uploads/2023/12/location-1.jpg 800w, http://multisite.test/wp-content/uploads/2023/12/location-1-300x206.jpg 300w, http://multisite.test/wp-content/uploads/2023/12/location-1-768x526.jpg 768w, http://multisite.test/wp-content/uploads/2023/12/location-1-600x411.jpg 600w" sizes="(max-width: 800px) 100vw, 800px" style="width:100%;height:68.5%;max-width:800px;">
+    </li>
+    <li class="shortcode-code-location-images-item">
+        <img width="500" height="485" src="http://multisite.test/wp-content/uploads/2023/12/location-2.jpg" class="attachment-full size-full" alt="" decoding="async" loading="lazy" srcset="http://multisite.test/wp-content/uploads/2023/12/location-2.jpg 500w, http://multisite.test/wp-content/uploads/2023/12/location-2-300x291.jpg 300w" sizes="(max-width: 500px) 100vw, 500px" style="width:100%;height:97%;max-width:500px;">
+    </li>
 </ul>
 ```
 
