@@ -78,6 +78,7 @@ $logo = dbc_manufacturer_copy('favourite-colours');
     "colour_slug" => 'rouge-705',
     "hex" => '#C52029',
     "code" => '705',
+    "favourite" => 0,
     "occurences" => '345',
     "url" => '/brands/renault/rouge-705',
   ],
