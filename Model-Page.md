@@ -100,6 +100,8 @@ change the `De-duplicate colours with images` setting on the plugin settings pag
 
 This shortcode can also be used on the product page when there is only one model per-product. It will not work on the product page when there is more than one model with the same colour.
 
+If colour families are enabled, you can query `colourfamily` for `Red`/`Green`/`Black`/etc. Make sure to use `array_key_exists("colourfamily", $color)` as `colourfamily` might not exist.
+
 ```php
 $colours = dbc_model_copy('colour-list');
 
