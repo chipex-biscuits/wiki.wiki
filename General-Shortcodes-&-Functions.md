@@ -183,3 +183,19 @@ $product_page = dbc_get_product_page();
   "vehicle_type" => "car"
 ]
 ```
+
+### Colour Family Page
+```
+$colourfamily_page = dbc_get_colourfamily_page();
+
+// returns
+[
+  "brand" => "BMW",
+  "brand_slug" => "bmw",
+  "manufacturer" => "BMW",
+  "manufacturer_slug" => "bmw",
+  "colourfamily" => "Red",
+  "colourfamily_slug" => "red",
+  "vehicle_type" => "car"
+]
+```
