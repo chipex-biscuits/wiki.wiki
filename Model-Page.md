@@ -94,13 +94,13 @@ Example text"
 
 ##### Functional
 
-change the `De-duplicate colours with images` setting on the plugin settings pages to split colours by distinct `image_path`s.
+Special cases:
 
-`image_path` must be prepended with the relevant CDN where the images are hosted, i.e., `https://cdn.chipex.com/bicycle/` for bicycle images.
-
-This shortcode can also be used on the product page when there is only one model per-product. It will not work on the product page when there is more than one model with the same colour.
-
-If colour families are enabled, you can query `colourfamily` for `Red`/`Green`/`Black`/etc. Make sure to use `array_key_exists("colourfamily", $color)` as `colourfamily` might not exist.
+- change the `De-duplicate colours with images` setting on the plugin settings pages to split colours by distinct `image_path`s.
+    - `image_path` must be prepended with the relevant CDN where the images are hosted, i.e., `https://cdn.chipex.com/bicycle/` for bicycle images.
+- This shortcode can also be used on the product page when there is only one model per-product. It will not work on the product page when there is more than one model with the same colour.
+- This shortcode can also be used on colour family pages, where it queries (e.g.,) all "blue" colours instead of all colours for one model
+- For colour families, be sure to use `array_key_exists("colourfamily", $color)` as `colourfamily` might not exist.
 
 ```php
 $colours = dbc_model_copy('colour-list');
@@ -117,7 +117,9 @@ $colours = dbc_model_copy('colour-list');
     "hex" => "#F9FBFD",
     "code" => "300",
     "url" => "/brands/bmw/alpine-white-300/",
-    "image_path" => "images2.giant-bicycles.com/w_2000,q_80/dbuqxmjgvgskfetsvk2g/2310162118.jpg"
+    "image_path" => "images2.giant-bicycles.com/w_2000,q_80/dbuqxmjgvgskfetsvk2g/2310162118.jpg",
+    "colourfamily" => "Red",
+    "colourfamily_slug" => "red",
   ]
   ...
 ]
