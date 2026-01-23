@@ -7,12 +7,15 @@ these shortcodes work on the manufacturer page (e.g., `/brands/acura/`) or the m
 	2. [favourite-colours](#favourite-colours)
 		1. [via PHP](#via-php-1)
 		2. [via WordPress shortcode](#via-wordpress-shortcode-1)
-	3. [code-locations](#code-locations)
+	3. [colour-families](#colour-families)
 		1. [via PHP](#via-php-2)
 		2. [via WordPress shortcode](#via-wordpress-shortcode-2)
-	4. [faqs](#faqs)
+	4. [code-locations](#code-locations)
 		1. [via PHP](#via-php-3)
 		2. [via WordPress shortcode](#via-wordpress-shortcode-3)
+	5. [faqs](#faqs)
+		1. [via PHP](#via-php-4)
+		2. [via WordPress shortcode](#via-wordpress-shortcode-4)
 2. [Text codes](#text-codes)
 	1. [via PHP](#via-php-4)
 	2. [via WordPress shortcode](#via-wordpress-shortcode-4)
@@ -95,6 +98,38 @@ $logo = dbc_manufacturer_copy('favourite-colours');
 <ul class="shortcode-favourite-colours">
     <li class="shortcode-favourite-colours-item">
         <a href="/brands/renault/rouge-705">RENAULT ROUGE (705)</a>
+    </li>
+    [...]
+</ul>
+```
+
+### colour-families
+
+```php
+$logo = dbc_manufacturer_copy('colour-families');
+
+// returns an array of arrays eg. below
+[
+  [
+    "manufacturer" => 'Renault',
+    "manufacturer_slug" => 'renault',
+    "colourfamily" => 'Red',
+    "colourfamily_slug" => 'red',
+    "url" => '/brands/renault/colours/red/',
+  ],
+  [...]
+]
+```
+
+#### via WordPress shortcode
+
+```html
+[chipex-manufacturer type="colour-families"]
+
+<!-- outputs list of models as html shown below -->
+<ul class="shortcode-colour-families">
+    <li class="shortcode-colour-families-item">
+        <a href="/brands/renault/colours/red">Renault Red</a>
     </li>
     [...]
 </ul>
