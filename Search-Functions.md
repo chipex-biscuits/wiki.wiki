@@ -82,8 +82,11 @@ Returned array:
   ]
 ]
 ```
+
 The above data should prove enough to create pagination elements.
+
 ### Get Search URL
+
 `dbc_get_search_url()`
 
 This function will return the search page url, e.g., `http://chipex.test/search/`.
@@ -109,3 +112,117 @@ A simple search form can be created as such
 ```
 
 An example of a search input with a dropdown to select manufacturer can be found [here](https://github.com/neilzilla/chipex-db-colours/blob/7452d1d8f53c495e894abba8fa7fa5cc37755b73/templates/test-search-box.php#L1-L15)
+
+### Get Manufacturer Search
+
+`dbc_get_manufacturer_search('all')`
+
+```php
+(
+    [0] => Array
+        (
+            [manufacturer_name] => Alpine
+            [manufacturer_slug] => alpine
+            [vehicle_type] => car
+            [logo] => Array
+                (
+                    [src] => https://cdn.chipex.com/logos/alpine_black.svg
+                    [width] => 
+                    [height] => 
+                    [resized] => 
+                    [other_sizes] => Array
+                        (
+                        )
+
+                )
+            [alt_logo] => Array
+                (
+                    [src] => https://cdn.chipex.com/logos/alpine_white.svg
+                    [width] => 
+                    [height] => 
+                    [resized] => 
+                    [other_sizes] => Array
+                        (
+                        )
+
+                )
+            [url] => http://chipex-uk.test/brands/alpine/
+        )
+)
+```
+
+### Get Model Search
+
+`dbc_get_model_search('all')`
+
+```php
+(
+    [0] => Array
+        (
+            [manufacturer_name] => BMW
+            [manufacturer_slug] => bmw
+            [vehicle_type] => car
+            [model_name] => ALPINA B7
+            [model_slug] => alpina-b7
+            [logo] => Array
+                (
+                    [src] => https://cdn.chipex.com/logos/bmw_black.svg
+                    [width] => 
+                    [height] => 
+                    [resized] => 
+                    [other_sizes] => Array
+                        (
+                        )
+
+                )
+
+            [alt_logo] => Array
+                (
+                    [src] => https://cdn.chipex.com/logos/bmw_white.svg
+                    [width] => 
+                    [height] => 
+                    [resized] => 
+                    [other_sizes] => Array
+                        (
+                        )
+
+                )
+
+            [url] => http://chipex-uk.test/brands/bmw/alpina-b7/
+        )
+
+    [1] => Array
+        (
+            [manufacturer_name] => BMW
+            [manufacturer_slug] => bmw
+            [vehicle_type] => car
+            [model_name] => ALPINA B6
+            [model_slug] => alpina-b6
+            [logo] => Array
+                (
+                    [src] => https://cdn.chipex.com/logos/bmw_black.svg
+                    [width] => 
+                    [height] => 
+                    [resized] => 
+                    [other_sizes] => Array
+                        (
+                        )
+
+                )
+
+            [alt_logo] => Array
+                (
+                    [src] => https://cdn.chipex.com/logos/bmw_white.svg
+                    [width] => 
+                    [height] => 
+                    [resized] => 
+                    [other_sizes] => Array
+                        (
+                        )
+
+                )
+
+            [url] => http://chipex-uk.test/brands/bmw/alpina-b6/
+        )
+)
+```
