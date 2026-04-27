@@ -34,10 +34,10 @@ see model/manufacturer page for better examples of what data these feedback, but
 ```
 
 ```php
-dbc_manufacturer_copy('seo-title');
-dbc_manufacturer_copy('seo-description');
-dbc_manufacturer_copy('header-content');
-dbc_manufacturer_copy('section-two-content');
-dbc_manufacturer_copy('section-three-content');
-dbc_manufacturer_copy('faqs');
+dbc_colourfamily_copy('seo-title');
+dbc_colourfamily_copy('seo-description');
+dbc_colourfamily_copy('header-content');
+dbc_colourfamily_copy('section-two-content');
+dbc_colourfamily_copy('section-three-content');
+dbc_colourfamily_copy('faqs');
 ```
